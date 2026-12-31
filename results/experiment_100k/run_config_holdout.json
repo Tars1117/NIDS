@@ -1,0 +1,17 @@
+{
+  "two_stage_config": {
+    "mode": "holdout",
+    "random_state": 42,
+    "matrix_test_size": 0.3,
+    "meta_fraction": 0.3,
+    "svm_max_train_samples": 20000,
+    "nn_max_train_samples": null
+  },
+  "sklearn": "1.9.0",
+  "python": "3.12.1",
+  "f1_definition": "2TP/(2TP+FP+FN) [OUR DECISION]; paper's printed formula not used",
+  "k": 20,
+  "test_size": 0.25,
+  "max_rows": 100000,
+  "scale": true
+}

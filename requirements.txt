@@ -1,0 +1,24 @@
+﻿# Core data handling
+pandas==3.0.5
+numpy==2.5.2
+
+# Machine learning (feature selection + classifiers, per paper Section V-A)
+scikit-learn==1.9.0
+scipy==1.18.0
+
+# Model serialization (saving trained models as .pkl to models/)
+joblib==1.5.3
+
+# Visualization (ROC curves, comparison charts - reproducing paper's Figs. 4-6)
+matplotlib==3.11.1
+seaborn==0.13.2
+
+# Testing (Module verification, per project rules)
+pytest
+
+# Notebook environment (for exploratory data analysis in notebooks/)
+jupyter
+notebook
+# Backend API
+fastapi==0.143.0
+uvicorn==0.54.0

@@ -1,0 +1,26 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+frontend/node_modules/
+frontend/.vite/
+
+.env
+.env.*
+!.env.example
+
+
+data/raw/
+
+models_smoke_10k/
+results_smoke_10k/
+
+# Temporary experiment outputs
+*.log
+terminaloutput
+unused.csv
+
+# Backup files
+*.backup
