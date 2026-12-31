@@ -140,7 +140,7 @@ Install the following before running the project:
 
 ```bash
 
-git clone https://github.com/poonampujitha/NIDS-using_ensemble_ml_and_feature_selection.git
+git clone https://github.com/Tars1117/NIDS.git
 
 cd network_intrusion_detection
 
